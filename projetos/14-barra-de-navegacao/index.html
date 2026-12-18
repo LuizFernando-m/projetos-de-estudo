@@ -1,14 +1,255 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Título da página</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Barra de Navegação</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <!-- seu código aqui -->
+    <!-- Barra de Navegação -->
+
+    <header class="cabecalho">
+
+        <div class="navbar">
+
+            <!-- Logo -->
+            <a href="#inicio" class="logo">
+                💻 DevCode
+            </a>
+
+            <!-- Menu -->
+            <nav aria-label="Menu principal">
+
+                <ul class="menu">
+
+                    <li>
+                        <a href="#inicio" class="ativo" aria-current="page">
+                            Início
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#sobre">
+                            Sobre
+                        </a>
+                    </li>
+
+                    <!-- Submenu -->
+                    <li class="dropdown">
+
+                        <a href="#servicos">
+                            Serviços ▾
+                        </a>
+
+                        <ul class="submenu">
+
+                            <li>
+                                <a href="#sites">
+                                    Criação de Sites
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#design">
+                                    Web Design
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#programacao">
+                                    Programação
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <li>
+                        <a href="#contato">
+                            Contato
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Conteúdo principal -->
+
+    <main>
+
+        <section id="inicio" class="hero">
+
+            <h1>Bem-vindo ao DevCode 🚀</h1>
+
+            <p>
+                Aprendendo desenvolvimento web
+                com HTML e CSS.
+            </p>
+
+            <a href="#sobre" class="botao">
+                Saiba Mais
+            </a>
+
+        </section>
+
+        <!-- Sobre -->
+
+        <section id="sobre" class="conteudo">
+
+            <h2>👨‍💻 Sobre Nós</h2>
+
+            <p>
+                O DevCode é um projeto criado para
+                praticar desenvolvimento web.
+            </p>
+
+            <p>
+                Aqui aprendemos a construir páginas
+                modernas utilizando HTML e CSS.
+            </p>
+
+            <p>
+                Nosso objetivo é melhorar nossas
+                habilidades em programação.
+            </p>
+
+        </section>
+
+        <!-- Serviços -->
+
+        <section id="servicos" class="conteudo">
+
+            <h2>🛠️ Nossos Serviços</h2>
+
+            <p>
+                Conheça algumas áreas do
+                desenvolvimento web.
+            </p>
+
+            <div class="cards">
+
+                <article id="sites" class="card">
+
+                    <h3>🌐 Criação de Sites</h3>
+
+                    <p>
+                        Desenvolvimento de páginas
+                        modernas e responsivas.
+                    </p>
+
+                </article>
+
+                <article id="design" class="card">
+
+                    <h3>🎨 Web Design</h3>
+
+                    <p>
+                        Criação de interfaces
+                        bonitas e organizadas.
+                    </p>
+
+                </article>
+
+                <article id="programacao" class="card">
+
+                    <h3>💻 Programação</h3>
+
+                    <p>
+                        Desenvolvimento de projetos
+                        utilizando tecnologias web.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Conteúdo para testar rolagem -->
+
+        <section class="conteudo">
+
+            <h2>📚 Aprendendo CSS</h2>
+
+            <p>
+                CSS é utilizado para definir
+                a aparência das páginas HTML.
+            </p>
+
+            <p>
+                Com CSS podemos modificar cores,
+                fontes, tamanhos e espaçamentos.
+            </p>
+
+            <p>
+                Também podemos criar animações,
+                efeitos visuais e layouts responsivos.
+            </p>
+
+            <p>
+                Neste projeto estamos aprendendo
+                a utilizar o Flexbox para organizar
+                elementos na página.
+            </p>
+
+            <p>
+                Role a página para verificar
+                se a barra de navegação continua
+                visível no topo.
+            </p>
+
+        </section>
+
+        <!-- Contato -->
+
+        <section id="contato" class="conteudo">
+
+            <h2>📩 Contato</h2>
+
+            <p>
+                Acompanhe meus projetos no GitHub.
+            </p>
+
+            <a
+                href="https://github.com/LuizFernando-m"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="botao"
+            >
+                Meu GitHub
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+
+    <footer>
+
+        <p>
+            © 2026 DevCode - Projeto 14
+        </p>
+
+        <p>
+            Desenvolvido por Luiz Fernando 💻
+        </p>
+
+    </footer>
 
 </body>
+
 </html>
