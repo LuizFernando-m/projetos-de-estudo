@@ -1,0 +1,265 @@
+/* Configurações gerais */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+
+body {
+    background-color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    color: #333;
+    padding: 30px 15px;
+}
+
+/* Container principal */
+
+.container {
+    background-color: white;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Cabeçalho */
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    color: #2563eb;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* Seções */
+
+section {
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+h2 {
+    font-size: 20px;
+    color: #334155;
+    margin-bottom: 20px;
+}
+
+/* Organização dos botões */
+
+.grupo-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Classe base de todos os botões */
+
+.btn {
+    padding: 12px 25px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+/* Botão primário */
+
+.btn-primario {
+    background-color: #2563eb;
+    color: white;
+}
+
+.btn-primario:hover {
+    background-color: #1d4ed8;
+}
+
+/* Botão secundário */
+
+.btn-secundario {
+    background-color: #10b981;
+    color: white;
+}
+
+.btn-secundario:hover {
+    background-color: #059669;
+}
+
+/* Botão contorno */
+
+.btn-contorno {
+    background-color: transparent;
+    color: #2563eb;
+    border: 2px solid #2563eb;
+}
+
+.btn-contorno:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Botões arredondados */
+
+.btn-redondo {
+    border-radius: 50px;
+}
+
+/* Efeito ao clicar */
+
+.btn:active:not(:disabled) {
+    transform: translateY(2px);
+}
+
+/* Efeito de foco */
+
+.btn:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 4px;
+}
+
+/* Botão que aumenta */
+
+.btn-crescer {
+    background-color: #8b5cf6;
+    color: white;
+}
+
+.btn-crescer:hover {
+    background-color: #7c3aed;
+    transform: scale(1.1);
+}
+
+/* Botão que sobe */
+
+.btn-subir {
+    background-color: #f97316;
+    color: white;
+}
+
+.btn-subir:hover {
+    background-color: #ea580c;
+    transform: translateY(-5px);
+}
+
+/* Botão com brilho */
+
+.btn-brilho {
+    background-color: #ec4899;
+    color: white;
+}
+
+.btn-brilho:hover {
+    background-color: #db2777;
+
+    box-shadow: 0 0 20px rgba(236, 72, 153, 0.6);
+}
+
+/* Botões desabilitados */
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-desabilitado {
+    background-color: #64748b;
+    color: white;
+}
+
+/* Botão de carregamento */
+
+.btn-carregando {
+    background-color: #2563eb;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Círculo girando */
+
+.spinner {
+    width: 18px;
+    height: 18px;
+
+    border: 3px solid rgba(255, 255, 255, 0.4);
+    border-top: 3px solid white;
+
+    border-radius: 50%;
+
+    animation: girar 1s linear infinite;
+}
+
+/* Animação */
+
+@keyframes girar {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+/* Rodapé */
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+footer p {
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    .grupo-botoes {
+        justify-content: center;
+    }
+
+    .btn {
+        font-size: 14px;
+        padding: 10px 18px;
+    }
+
+}
