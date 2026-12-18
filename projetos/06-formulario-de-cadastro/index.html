@@ -7,7 +7,123 @@
 </head>
 <body>
 
-  <!-- seu código aqui -->
+ <h1>Cadastro para Curso</h1>
+
+    <form action="#" method="get">
+
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome"
+                   placeholder="Digite seu nome" required>
+            <br><br>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Digite seu e-mail" required>
+            <br><br>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" required>
+            <br><br>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone"
+                   placeholder="(00) 00000-0000">
+            <br><br>
+
+            <label for="nascimento">Data de nascimento:</label>
+            <input type="date" id="nascimento" name="nascimento" required>
+            <br><br>
+
+            <label for="idade">Idade:</label>
+            <input type="number" id="idade" name="idade"
+                   min="10" max="100">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Escolha seu turno</legend>
+
+            <input type="radio" id="manha" name="turno"
+                   value="manha" required>
+            <label for="manha">Manhã</label>
+            <br>
+
+            <input type="radio" id="tarde" name="turno" value="tarde">
+            <label for="tarde">Tarde</label>
+            <br>
+
+            <input type="radio" id="noite" name="turno" value="noite">
+            <label for="noite">Noite</label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Interesses</legend>
+
+            <input type="checkbox" id="programacao"
+                   name="interesses" value="programacao">
+            <label for="programacao">Programação</label>
+            <br>
+
+            <input type="checkbox" id="design"
+                   name="interesses" value="design">
+            <label for="design">Design</label>
+            <br>
+
+            <input type="checkbox" id="tecnologia"
+                   name="interesses" value="tecnologia">
+            <label for="tecnologia">Tecnologia</label>
+        </fieldset>
+
+        <br>
+
+        <label for="curso">Escolha o curso:</label>
+        <select id="curso" name="curso" required>
+            <option value="">Selecione</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+        </select>
+
+        <br><br>
+
+        <label for="cidade">Cidade:</label>
+        <input type="text" id="cidade" name="cidade"
+               list="cidades" placeholder="Digite sua cidade">
+
+        <datalist id="cidades">
+            <option value="Fortaleza">
+            <option value="Sobral">
+            <option value="Tejuçuoca">
+            <option value="Canindé">
+        </datalist>
+
+        <br><br>
+
+        <label for="experiencia">Nível de experiência:</label>
+        <input type="range" id="experiencia" name="experiencia"
+               min="0" max="10">
+
+        <br><br>
+
+        <label for="observacoes">Observações:</label>
+        <br>
+        <textarea id="observacoes" name="observacoes"
+                  rows="4" cols="40"
+                  placeholder="Digite suas observações"></textarea>
+
+        <br><br>
+
+        <button type="submit">Enviar cadastro</button>
+        <button type="reset">Limpar</button>
+
+    </form>
+
 
 </body>
 </html>
