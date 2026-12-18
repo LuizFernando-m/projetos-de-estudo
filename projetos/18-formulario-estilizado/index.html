@@ -1,14 +1,164 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Título da página</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário Estilizado</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- seu código aqui -->
+    <main class="container">
+
+        <div class="formulario-card">
+
+            <header>
+                <div class="icone">📝</div>
+                <h1>Entre em Contato</h1>
+                <p>Preencha o formulário abaixo para enviar sua mensagem.</p>
+            </header>
+
+            <form action="#" method="get">
+
+                <div class="linha">
+
+                    <div class="campo">
+                        <label for="nome">Nome *</label>
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            placeholder="Seu nome"
+                            autocomplete="given-name"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="sobrenome">Sobrenome *</label>
+                        <input
+                            type="text"
+                            id="sobrenome"
+                            name="sobrenome"
+                            placeholder="Seu sobrenome"
+                            autocomplete="family-name"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail *</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="exemplo@email.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input
+                        type="tel"
+                        id="telefone"
+                        name="telefone"
+                        placeholder="(85) 99999-9999"
+                        autocomplete="tel"
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="assunto">Assunto *</label>
+
+                    <select id="assunto" name="assunto" required>
+                        <option value="" disabled selected>
+                            Selecione um assunto
+                        </option>
+                        <option value="duvida">Dúvida</option>
+                        <option value="sugestao">Sugestão</option>
+                        <option value="suporte">Suporte</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+
+                <fieldset class="campo">
+                    <legend>Como prefere ser contatado?</legend>
+
+                    <div class="opcoes">
+
+                        <label class="opcao">
+                            <input
+                                type="radio"
+                                name="contato"
+                                value="email"
+                                checked
+                            >
+                            E-mail
+                        </label>
+
+                        <label class="opcao">
+                            <input
+                                type="radio"
+                                name="contato"
+                                value="telefone"
+                            >
+                            Telefone
+                        </label>
+
+                    </div>
+                </fieldset>
+
+                <div class="campo">
+                    <label for="mensagem">Mensagem *</label>
+
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="5"
+                        placeholder="Digite sua mensagem aqui..."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="termos">
+
+                    <label class="opcao">
+                        <input
+                            type="checkbox"
+                            name="termos"
+                            required
+                        >
+                        Concordo com o envio dos meus dados para contato.
+                    </label>
+
+                </div>
+
+                <div class="botoes">
+
+                    <button type="reset" class="btn btn-limpar">
+                        Limpar
+                    </button>
+
+                    <button type="submit" class="btn btn-enviar">
+                        Enviar Mensagem →
+                    </button>
+
+                </div>
+
+            </form>
+
+            <footer>
+                <p>🔒 Seus dados devem ser tratados com segurança.</p>
+                <p>Desenvolvido por Luiz Fernando 💻</p>
+            </footer>
+
+        </div>
+
+    </main>
 
 </body>
 </html>
