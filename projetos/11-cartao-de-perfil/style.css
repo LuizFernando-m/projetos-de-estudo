@@ -1,0 +1,72 @@
+body {
+    background-color: #e8eaf6;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+/* Cartão de perfil */
+.card {
+    background-color: white;
+    width: 320px;
+    max-width: calc(100% - 40px);
+    box-sizing: border-box;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Foto redonda */
+#foto {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #6366f1;
+}
+
+/* Nome */
+h1 {
+    color: #333;
+    font-size: 24px;
+}
+
+/* Descrição */
+p {
+    color: #666;
+    font-size: 15px;
+}
+
+/* Links */
+.contatos {
+    margin-top: 25px;
+}
+
+.contatos a {
+    display: inline-block;
+    background-color: #6366f1;
+    color: white;
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Efeito ao passar o mouse */
+.contatos a:hover {
+    background-color: #4338ca;
+}
+
+/* Desafio extra: modo escuro */
+.card.escuro {
+    background-color: #1e1e2e;
+}
+
+.card.escuro h1 {
+    color: white;
+}
+
+.card.escuro p {
+    color: #cccccc;
+}
