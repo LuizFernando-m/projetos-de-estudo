@@ -1,13 +1,84 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Título da página</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Mídia</title>
 </head>
 <body>
 
-  <!-- seu código aqui -->
+    <h1>Minha Página de Mídia</h1>
+
+    <p>
+        Gosto de tecnologia, computadores e internet.
+        Nesta página vou mostrar vídeos, áudio e um mapa.
+    </p>
+
+    <hr>
+
+    <h2>Vídeo do YouTube</h2>
+
+    <p>Um vídeo sobre tecnologia e vídeos na internet.</p>
+
+    <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/M7lc1UVf-VE"
+        title="Vídeo sobre tecnologia"
+        allowfullscreen>
+    </iframe>
+
+    <hr>
+
+    <h2>Áudio</h2>
+
+    <p>Um exemplo de áudio com controles.</p>
+
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+        Seu navegador não suporta áudio.
+    </audio>
+
+    <hr>
+
+    <h2>Mapa</h2>
+
+    <p>Localização de Tejuçuoca, Ceará.</p>
+
+    <iframe
+        src="https://www.google.com/maps?q=Teju%C3%A7uoca%2C+Cear%C3%A1&output=embed"
+        width="560"
+        height="350"
+        title="Mapa de Tejuçuoca"
+        loading="lazy">
+    </iframe>
+
+    <hr>
+
+    <h2>Vídeo Local</h2>
+
+    <p>Exemplo de vídeo com reprodução automática.</p>
+
+    <video width="400" controls autoplay muted loop>
+        <source src="video.mp4" type="video/mp4">
+        Seu navegador não suporta vídeos.
+    </video>
+
+    <hr>
+
+    <h2>Curiosidade</h2>
+
+    <p>
+        O autoplay costuma precisar do muted porque
+        os navegadores bloqueiam vídeos que começam
+        automaticamente com som.
+    </p>
+
+    <hr>
+
+    <p>Projeto 10 - Página de Mídia</p>
+
+    <p>Desenvolvido por Luiz Fernando.</p>
 
 </body>
 </html>
