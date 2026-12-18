@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #334155;
+}
+
+.container {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.formulario-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.icone {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    color: #4338ca;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 15px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.linha {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.campo {
+    margin-bottom: 22px;
+}
+
+.campo,
+.linha > div {
+    min-width: 0;
+}
+
+.campo label,
+.campo legend {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+    width: 100%;
+    padding: 14px 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #334155;
+    background-color: #f8fafc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+    opacity: 1;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):focus,
+select:focus,
+textarea:focus {
+    border-color: #6366f1;
+    outline: 3px solid rgba(99, 102, 241, 0.2);
+    background-color: white;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown):valid,
+textarea:not(:placeholder-shown):valid,
+select:valid {
+    border-color: #22c55e;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown):invalid,
+textarea:not(:placeholder-shown):invalid,
+select:invalid {
+    border-color: #ef4444;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown):invalid:focus,
+textarea:not(:placeholder-shown):invalid:focus,
+select:invalid:focus {
+    border-color: #ef4444;
+    outline-color: rgba(239, 68, 68, 0.2);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+select {
+    cursor: pointer;
+}
+
+fieldset.campo {
+    border: none;
+    padding: 0;
+    min-width: 0;
+}
+
+.opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+.opcao {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #475569;
+    font-weight: normal;
+}
+
+.campo .opcao {
+    display: flex;
+    font-weight: normal;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    accent-color: #6366f1;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.termos {
+    margin: 25px 0;
+}
+
+.termos .opcao {
+    line-height: 1.5;
+}
+
+.botoes {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    flex: 1;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-enviar {
+    background-color: #6366f1;
+    color: white;
+}
+
+.btn-enviar:hover {
+    background-color: #4338ca;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(99, 102, 241, 0.3);
+}
+
+.btn-limpar {
+    background-color: #e2e8f0;
+    color: #475569;
+}
+
+.btn-limpar:hover {
+    background-color: #cbd5e1;
+}
+
+.btn:active {
+    transform: translateY(2px);
+}
+
+.btn:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #e2e8f0;
+}
+
+footer p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 15px;
+    }
+
+    .formulario-card {
+        padding: 25px 20px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .linha {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .botoes {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .opcoes {
+        gap: 15px;
+    }
+
+}
