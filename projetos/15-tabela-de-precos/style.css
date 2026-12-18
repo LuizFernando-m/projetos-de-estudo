@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    color: #334155;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #1e40af;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 18px;
+    color: #64748b;
+}
+
+.planos {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card {
+    background-color: white;
+    position: relative;
+
+    flex: 1;
+    min-width: 250px;
+
+    padding: 40px 25px;
+    border-radius: 15px;
+
+    border: 2px solid #e2e8f0;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card h2 {
+    font-size: 26px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.preco {
+    margin-bottom: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    gap: 5px;
+}
+
+.preco strong {
+    font-size: 42px;
+    color: #2563eb;
+}
+
+.preco span {
+    font-size: 16px;
+    color: #64748b;
+}
+
+.card ul {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 35px;
+    flex-grow: 1;
+}
+
+.card li {
+    padding: 12px 0;
+    font-size: 15px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #334155;
+}
+
+.card li.indisponivel {
+    color: #94a3b8;
+}
+
+.btn {
+    display: inline-block;
+
+    padding: 15px 25px;
+
+    border: 2px solid transparent;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    text-decoration: none;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.btn-primario {
+    background-color: #2563eb;
+    color: white;
+}
+
+.btn-primario:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-secundario {
+    background-color: #e2e8f0;
+    color: #1e40af;
+}
+
+.btn-secundario:hover {
+    background-color: #cbd5e1;
+}
+
+.btn:active {
+    transform: translateY(2px);
+}
+
+.btn:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 4px;
+}
+
+.destaque {
+    border: 3px solid #2563eb;
+
+    transform: scale(1.05);
+
+    box-shadow: 0 10px 35px rgba(37, 99, 235, 0.2);
+
+    z-index: 1;
+}
+
+.destaque h2 {
+    color: #2563eb;
+}
+
+.selo {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background-color: #2563eb;
+    color: white;
+
+    padding: 10px 20px;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    white-space: nowrap;
+
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.contato {
+    text-align: center;
+    margin-top: 80px;
+    padding: 40px 20px;
+}
+
+.contato h2 {
+    color: #1e40af;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.contato p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 25px;
+    border-top: 1px solid #cbd5e1;
+}
+
+footer p {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+
+    .planos {
+        gap: 35px;
+    }
+
+    .destaque {
+        transform: scale(1);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    .planos {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .card {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .preco strong {
+        font-size: 36px;
+    }
+
+    .destaque {
+        transform: scale(1);
+    }
+
+}
