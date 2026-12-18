@@ -6,8 +6,115 @@
   <title>Título da página</title>
 </head>
 <body>
+    <h1>Meu Horário Escolar</h1>
 
-  <!-- seu código aqui -->
+    <table border="1">
+        <caption>Horário Semanal de Aulas</caption>
+
+        <thead>
+            <tr>
+                <th scope="col">Horário</th>
+                <th scope="col">Segunda</th>
+                <th scope="col">Terça</th>
+                <th scope="col">Quarta</th>
+                <th scope="col">Quinta</th>
+                <th scope="col">Sexta</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th scope="row">07:00 - 08:00</th>
+                <td rowspan="2">Matemática</td>
+                <td>Português</td>
+                <td>História</td>
+                <td>Geografia</td>
+                <td>Ciências</td>
+            </tr>
+
+            <tr>
+                <th scope="row">08:00 - 09:00</th>
+                <td>Inglês</td>
+                <td>Matemática</td>
+                <td>Português</td>
+                <td>Educação Física</td>
+            </tr>
+
+            <tr>
+                <td colspan="6" align="center">
+                    <strong>INTERVALO</strong>
+                </td>
+            </tr>
+
+            <tr>
+                <th scope="row">09:20 - 10:20</th>
+                <td>História</td>
+                <td>Ciências</td>
+                <td>Português</td>
+                <td>Matemática</td>
+                <td>Artes</td>
+            </tr>
+
+            <tr>
+                <th scope="row">10:20 - 11:20</th>
+                <td>Geografia</td>
+                <td>Matemática</td>
+                <td>Inglês</td>
+                <td>História</td>
+                <td>Português</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h2>Minhas Notas</h2>
+
+    <table border="1">
+        <caption>Notas por Matéria</caption>
+
+        <thead>
+            <tr>
+                <th scope="col">Matéria</th>
+                <th scope="col">Nota</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Matemática</td>
+                <td>9,0</td>
+            </tr>
+
+            <tr>
+                <td>Português</td>
+                <td>8,0</td>
+            </tr>
+
+            <tr>
+                <td>História</td>
+                <td>9,0</td>
+            </tr>
+
+            <tr>
+                <td>Geografia</td>
+                <td>8,0</td>
+            </tr>
+
+            <tr>
+                <td>Ciências</td>
+                <td>10,0</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th scope="row">Média</th>
+                <td><strong>8,8</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+
 
 </body>
 </html>
